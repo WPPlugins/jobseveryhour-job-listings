@@ -1,0 +1,11 @@
+/* Editor only: the preview cannot be clicked, so links should not look clickable there. */
+.wp-block-jobseveryhour-job-listings .jehjl a,
+.wp-block-jobseveryhour-job-listings .jehjl button,
+.wp-block-jobseveryhour-job-listings .jehjl input {
+	pointer-events: none;
+}
+.jehjl-editor-hint {
+	margin: 0 0 8px;
+	font-size: 12px;
+	color: #757575;
+}

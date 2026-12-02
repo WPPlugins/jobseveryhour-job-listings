@@ -1,0 +1,93 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jobseveryhour/job-listings",
+	"version": "1.0.0",
+	"title": "Job Listings",
+	"category": "widgets",
+	"icon": "id-alt",
+	"description": "Live job listings from employers' own career pages, by Jobs Every Hour. Search by keyword and place, filter remote or entry-level jobs.",
+	"keywords": [ "jobs", "job board", "careers", "hiring", "vacancies" ],
+	"textdomain": "jobseveryhour-job-listings",
+	"attributes": {
+		"query": { "type": "string", "default": "" },
+		"location": { "type": "string", "default": "" },
+		"company": { "type": "string", "default": "" },
+		"category": { "type": "string", "default": "" },
+		"remote": { "type": "boolean", "default": false },
+		"salaryOnly": { "type": "boolean", "default": false },
+		"entryLevel": { "type": "boolean", "default": false },
+		"days": { "type": "number", "default": 0 },
+		"sort": { "type": "string", "default": "newest", "enum": [ "newest", "relevance" ] },
+		"count": { "type": "number", "default": 10 },
+		"layout": { "type": "string", "default": "list", "enum": [ "list", "cards", "table", "compact" ] },
+		"columns": { "type": "number", "default": 2 },
+		"showSearch": { "type": "boolean", "default": false },
+		"pagination": { "type": "string", "default": "none", "enum": [ "none", "links", "loadmore" ] },
+		"seeAll": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"color": { "text": true, "background": true, "link": true }
+	},
+	"example": {
+		"attributes": { "query": "nurse", "count": 3, "layout": "list" }
+	},
+	"variations": [
+		{
+			"name": "remote-jobs",
+			"title": "Remote Jobs",
+			"description": "The newest remote jobs, as cards.",
+			"keywords": [ "remote", "work from home", "telecommute" ],
+			"attributes": { "remote": true, "layout": "cards", "columns": 2, "count": 6 },
+			"scope": [ "inserter", "transform" ]
+		},
+		{
+			"name": "job-search",
+			"title": "Job Search",
+			"description": "A search form (keyword, place, remote) with results and pages.",
+			"keywords": [ "search", "job board", "find jobs" ],
+			"attributes": { "showSearch": true, "layout": "cards", "columns": 2, "count": 12, "pagination": "links" },
+			"scope": [ "inserter", "transform" ]
+		},
+		{
+			"name": "internships",
+			"title": "Internships",
+			"description": "Internships open now, for students and graduates.",
+			"keywords": [ "internship", "students", "college", "graduate" ],
+			"attributes": { "query": "internship", "layout": "list", "count": 8, "pagination": "loadmore" },
+			"scope": [ "inserter", "transform" ]
+		},
+		{
+			"name": "local-jobs",
+			"title": "Local Jobs",
+			"description": "Jobs in your city or state with a search form. Set the place in the block settings.",
+			"keywords": [ "local", "near me", "city", "community" ],
+			"attributes": { "location": "Chicago, IL", "showSearch": true, "layout": "table", "count": 10, "pagination": "links" },
+			"scope": [ "inserter", "transform" ]
+		},
+		{
+			"name": "entry-level-jobs",
+			"title": "Entry-Level Jobs",
+			"description": "Jobs without senior titles, newest first.",
+			"keywords": [ "entry level", "junior", "graduate", "first job" ],
+			"attributes": { "entryLevel": true, "layout": "list", "count": 8 },
+			"scope": [ "inserter", "transform" ]
+		},
+		{
+			"name": "latest-jobs-sidebar",
+			"title": "Latest Jobs (compact)",
+			"description": "A short list of the newest jobs for sidebars and footers.",
+			"keywords": [ "sidebar", "latest", "widget" ],
+			"attributes": { "layout": "compact", "count": 5 },
+			"scope": [ "inserter", "transform" ]
+		}
+	],
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "jehjl-front",
+	"render": "file:./render.php"
+}

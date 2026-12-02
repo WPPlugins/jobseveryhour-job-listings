@@ -1,0 +1,1251 @@
+# Copyright (C) 2026 Jobs Every Hour
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: JobsEveryHour Job Listings 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jobseveryhour-job-listings\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T09:32:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: jobseveryhour-job-listings\n"
+
+#. Plugin Name of the plugin
+#: jobseveryhour-job-listings.php
+msgid "JobsEveryHour Job Listings"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: jobseveryhour-job-listings.php
+msgid "https://jobseveryhour.com/widgets/"
+msgstr ""
+
+#. Description of the plugin
+#: jobseveryhour-job-listings.php
+msgid "Show live job listings on your site with a block, shortcode, widget or Elementor widget: 750,000+ open jobs read from employers' own career pages. Free, no API key."
+msgstr ""
+
+#. Author of the plugin
+#: jobseveryhour-job-listings.php
+msgid "Jobs Every Hour"
+msgstr ""
+
+#. Author URI of the plugin
+#: jobseveryhour-job-listings.php
+msgid "https://jobseveryhour.com/about/"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:37
+#: includes/class-jehjl-admin.php:38
+#: includes/class-jehjl-admin.php:119
+#: includes/class-jehjl-elementor-widget.php:35
+#: includes/class-jehjl-widget.php:23
+msgid "Job Listings"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:92
+msgid "Testing…"
+msgstr ""
+
+#. translators: 1: response time in milliseconds, 2: number of open jobs.
+#: includes/class-jehjl-admin.php:94
+#, php-format
+msgid "Connected in %1$s ms. %2$s open jobs available."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-jehjl-admin.php:96
+#, php-format
+msgid "Could not connect: %s"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:97
+msgid "Updating preview…"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:98
+msgid "Copied"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:99
+#: includes/class-jehjl-admin.php:265
+msgid "Copy"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:121
+msgid "Live jobs from employers’ own career pages, read from Jobs Every Hour. These are the defaults for every block, shortcode and widget that does not set its own."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:124
+msgid "Cached jobs cleared. Lists will be read again on their next view."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:133
+msgid "Default search"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:136
+#: includes/class-jehjl-elementor-widget.php:97
+#: includes/class-jehjl-wpjm.php:234
+#: blocks/job-listings/index.js:97
+msgid "Keywords"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:138
+#: includes/class-jehjl-elementor-widget.php:99
+msgid "e.g. nurse, python, teacher"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:139
+msgid "Leave empty to show the newest jobs."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:143
+#: includes/class-jehjl-elementor-widget.php:107
+#: includes/class-jehjl-renderer.php:495
+#: includes/class-jehjl-renderer.php:600
+#: includes/class-jehjl-wpjm.php:235
+#: blocks/job-listings/index.js:107
+msgid "Location"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:145
+msgid "e.g. Austin, TX or Texas"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:151
+msgid "City, state or country. Type “remote” for remote jobs."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:155
+#: includes/class-jehjl-elementor-widget.php:202
+#: blocks/job-listings/index.js:247
+msgid "Number of jobs"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:162
+msgid "Display"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:165
+#: includes/class-jehjl-elementor-widget.php:172
+#: includes/class-jehjl-elementor-widget.php:179
+#: blocks/job-listings/index.js:210
+#: blocks/job-listings/index.js:215
+msgid "Layout"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:172
+msgid "Card columns"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:181
+msgid "Posting date"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:184
+msgid "How long ago (3 days ago)"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:185
+msgid "Date (site date format)"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:186
+msgid "Hidden"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:191
+msgid "Details"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:194
+msgid "Show company initials next to jobs"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:195
+msgid "Open job links in a new tab"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:196
+msgid "Show a “See all jobs” link under each list (to the same search on Jobs Every Hour)"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:204
+msgid "Credit link"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:207
+msgid "Credit"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:209
+msgid "Show “Jobs by Jobs Every Hour” under the lists"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:210
+msgid "Off unless you turn it on. It is a thank-you to the free service and is never required."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:217
+msgid "Performance"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:220
+msgid "Keep jobs for"
+msgstr ""
+
+#. translators: %s: number of hours.
+#: includes/class-jehjl-admin.php:225
+#, php-format
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-jehjl-admin.php:228
+msgid "Each list is read once per period and kept on your server; visitors never wait for it. When jobseveryhour.com cannot be reached, the last copy keeps showing."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:239
+msgid "Live preview"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:240
+msgid "Shows the defaults above as visitors will see them (your theme’s fonts and colors apply on the site)."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:256
+msgid "Add jobs to a page"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:258
+msgid "Block editor: add the “Job Listings” block, or a pattern from the “Job listings” category."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:259
+msgid "Elementor: drag the “Job Listings” widget."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:260
+msgid "Sidebars: Appearance → Widgets → “Job Listings”."
+msgstr ""
+
+#: includes/class-jehjl-admin.php:261
+msgid "Anywhere else, this shortcode:"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:264
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:268
+msgid "Options:"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:274
+msgid "Connection"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:276
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:282
+msgid "Clear cached jobs"
+msgstr ""
+
+#. translators: 1: link to the privacy policy, 2: link to the terms.
+#: includes/class-jehjl-admin.php:288
+#, php-format
+msgid "Lists are read from jobseveryhour.com by your server. Only the search words and places of your lists are sent. %1$s · %2$s"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:289
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:290
+msgid "Terms"
+msgstr ""
+
+#: includes/class-jehjl-admin.php:346
+#: includes/class-jehjl-wpjm.php:273
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-jehjl-api.php:405
+msgid "Jobs could not be loaded a moment ago; the next try is in a few minutes."
+msgstr ""
+
+#: includes/class-jehjl-api.php:408
+msgid "Too many new job searches in the last minute; please try again shortly."
+msgstr ""
+
+#: includes/class-jehjl-api.php:527
+msgid "No such list on jobseveryhour.com."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-jehjl-api.php:531
+#, php-format
+msgid "jobseveryhour.com answered with status %d."
+msgstr ""
+
+#: includes/class-jehjl-api.php:535
+msgid "jobseveryhour.com sent an answer that could not be read."
+msgstr ""
+
+#: includes/class-jehjl-data.php:330
+#: blocks/job-listings/index.js:23
+msgid "Healthcare"
+msgstr ""
+
+#: includes/class-jehjl-data.php:331
+#: blocks/job-listings/index.js:24
+msgid "Engineering"
+msgstr ""
+
+#: includes/class-jehjl-data.php:332
+#: blocks/job-listings/index.js:25
+msgid "Manufacturing & Trades"
+msgstr ""
+
+#: includes/class-jehjl-data.php:333
+#: blocks/job-listings/index.js:26
+msgid "Sales & Business Development"
+msgstr ""
+
+#: includes/class-jehjl-data.php:334
+#: blocks/job-listings/index.js:27
+msgid "Retail & Hospitality"
+msgstr ""
+
+#: includes/class-jehjl-data.php:335
+#: blocks/job-listings/index.js:28
+msgid "Operations"
+msgstr ""
+
+#: includes/class-jehjl-data.php:336
+#: blocks/job-listings/index.js:29
+msgid "Finance"
+msgstr ""
+
+#: includes/class-jehjl-data.php:337
+#: blocks/job-listings/index.js:30
+msgid "Supply Chain & Logistics"
+msgstr ""
+
+#: includes/class-jehjl-data.php:338
+#: blocks/job-listings/index.js:31
+msgid "Data & Research"
+msgstr ""
+
+#: includes/class-jehjl-data.php:339
+#: blocks/job-listings/index.js:32
+msgid "Education & Training"
+msgstr ""
+
+#: includes/class-jehjl-data.php:340
+#: blocks/job-listings/index.js:33
+msgid "Marketing & Community"
+msgstr ""
+
+#: includes/class-jehjl-data.php:341
+#: blocks/job-listings/index.js:34
+msgid "Customer Service & Support"
+msgstr ""
+
+#: includes/class-jehjl-data.php:342
+#: blocks/job-listings/index.js:35
+msgid "Compliance & Legal"
+msgstr ""
+
+#: includes/class-jehjl-data.php:343
+#: blocks/job-listings/index.js:36
+msgid "Security"
+msgstr ""
+
+#: includes/class-jehjl-data.php:344
+#: blocks/job-listings/index.js:37
+msgid "HR & Recruiting"
+msgstr ""
+
+#: includes/class-jehjl-data.php:345
+#: blocks/job-listings/index.js:38
+msgid "Consulting"
+msgstr ""
+
+#: includes/class-jehjl-data.php:346
+#: blocks/job-listings/index.js:39
+msgid "Design"
+msgstr ""
+
+#: includes/class-jehjl-data.php:347
+#: blocks/job-listings/index.js:40
+msgid "Product"
+msgstr ""
+
+#: includes/class-jehjl-data.php:348
+#: blocks/job-listings/index.js:41
+msgid "Other"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:90
+#: blocks/job-listings/index.js:94
+msgid "Which jobs"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:100
+msgid "Leave empty for the newest jobs."
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:109
+msgid "e.g. Austin, TX"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:116
+#: includes/class-jehjl-widget.php:133
+#: blocks/job-listings/index.js:118
+msgid "Remote jobs only"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:122
+#: blocks/job-listings/index.js:22
+msgid "Any category"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:126
+msgid "Category"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:130
+msgid "Used when there are no keywords."
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:136
+#: blocks/job-listings/index.js:139
+msgid "Only one company"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:138
+msgid "e.g. Stripe"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:145
+#: blocks/job-listings/index.js:155
+msgid "Only jobs that list a salary"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:153
+#: blocks/job-listings/index.js:165
+msgid "Entry-level (no senior titles)"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:161
+#: includes/class-jehjl-renderer.php:498
+#: includes/class-jehjl-renderer.php:557
+#: includes/class-jehjl-renderer.php:604
+#: blocks/job-listings/index.js:176
+msgid "Posted"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:188
+#: blocks/job-listings/index.js:233
+msgid "Columns"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:213
+#: blocks/job-listings/index.js:259
+msgid "Show a search form"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:221
+#: blocks/job-listings/index.js:271
+msgid "More jobs"
+msgstr ""
+
+#: includes/class-jehjl-elementor-widget.php:230
+#: includes/class-jehjl-widget.php:134
+#: blocks/job-listings/index.js:286
+msgid "Show the \"See all jobs\" link"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:55
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:56
+msgid "More jobs loaded."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:57
+msgid "More jobs could not be loaded. Opening the next page instead."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:140
+#: includes/class-jehjl-plugin.php:144
+msgid "This list cannot be continued here."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:159
+msgid "Job listings"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:163
+msgid "Job board page with search"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:164
+msgid "A heading, a short introduction and a searchable job list with pages."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:165
+msgid "Find your next job"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:166
+msgid "Search open jobs from employers’ own career pages. Every listing is checked against the company’s site, so you see real, current openings."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:176
+msgid "Latest jobs (sidebar)"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:177
+msgid "A short list of the newest jobs for a sidebar or footer."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:178
+#: includes/class-jehjl-widget.php:40
+msgid "Latest jobs"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:187
+msgid "Remote jobs section"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:188
+msgid "Remote jobs in three columns of cards."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:189
+msgid "Remote jobs"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:190
+msgid "Work from anywhere: the newest remote openings."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:199
+msgid "Internships for students"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:200
+msgid "Internships with a \"Load more\" button, for college career pages."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:201
+msgid "Internships"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:202
+msgid "Internships open now at companies hiring students and recent graduates."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:211
+msgid "Local jobs (for news and community sites)"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:212
+msgid "Jobs in one city or state with a search form. Set your place in the block settings."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:213
+msgid "Jobs near you"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:214
+msgid "Open jobs at local employers, updated every hour."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:224
+#: includes/class-jehjl-plugin.php:226
+msgid "Entry-level jobs"
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:225
+msgid "Jobs without senior titles, newest first."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:227
+msgid "Roles open to people starting out."
+msgstr ""
+
+#: includes/class-jehjl-plugin.php:266
+msgid "Settings"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:295
+msgid "Job listings are not available at the moment. Please check back soon."
+msgstr ""
+
+#. translators: %s: error message. Shown to editors only.
+#: includes/class-jehjl-renderer.php:298
+#, php-format
+msgid "(Editors only: %s)"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:302
+msgid "No more jobs on this page. The full list is on Jobs Every Hour."
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:304
+msgid "No open jobs match this search right now. Try fewer words or another place."
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:318
+#: includes/class-jehjl-renderer.php:621
+msgid "(opens in a new tab)"
+msgstr ""
+
+#. translators: %s: link to Jobs Every Hour.
+#: includes/class-jehjl-renderer.php:326
+#, php-format
+msgid "Jobs by %s"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:396
+msgid "What"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:397
+msgid "Job title, skill or company"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:399
+msgid "Where"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:400
+msgid "City, state or country"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:402
+#: includes/class-jehjl-wpjm.php:236
+msgid "Remote only"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:404
+msgid "Search jobs"
+msgstr ""
+
+#. translators: %s: search words or category.
+#: includes/class-jehjl-renderer.php:431
+#, php-format
+msgid "remote “%s” jobs"
+msgstr ""
+
+#. translators: %s: search words or category.
+#: includes/class-jehjl-renderer.php:431
+#, php-format
+msgid "“%s” jobs"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:433
+msgid "remote jobs"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:433
+msgid "jobs"
+msgstr ""
+
+#. translators: 1: "jobs" phrase, 2: company.
+#: includes/class-jehjl-renderer.php:437
+#, php-format
+msgid "%1$s at %2$s"
+msgstr ""
+
+#. translators: 1: "jobs" phrase, 2: place.
+#: includes/class-jehjl-renderer.php:441
+#, php-format
+msgid "%1$s in %2$s"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:455
+msgid "No matching jobs"
+msgstr ""
+
+#. translators: 1: number of jobs, 2: what they are, e.g. "“nurse” jobs in Texas".
+#: includes/class-jehjl-renderer.php:459
+#, php-format
+msgid "%1$s open %2$s"
+msgstr ""
+
+#. translators: %s: what the jobs are, e.g. "“nurse” jobs in Texas".
+#: includes/class-jehjl-renderer.php:462
+#, php-format
+msgid "Newest %s"
+msgstr ""
+
+#. translators: 1: number of jobs, 2: what they are, e.g. "“nurse” jobs in Texas".
+#: includes/class-jehjl-renderer.php:475
+#, php-format
+msgid "See all %1$s %2$s"
+msgstr ""
+
+#. translators: %s: what the jobs are, e.g. "“nurse” jobs in Texas".
+#: includes/class-jehjl-renderer.php:478
+#, php-format
+msgid "See all %s"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:494
+#: includes/class-jehjl-renderer.php:591
+msgid "Job"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:496
+#: includes/class-jehjl-renderer.php:601
+msgid "Salary"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:576
+#: includes/class-jehjl-renderer.php:594
+#: includes/class-jehjl-renderer.php:637
+msgid "Remote"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:601
+msgid "Not listed"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:634
+msgid "New"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:640
+msgid "Salary:"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:660
+msgid "Load more jobs"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:668
+msgid "Job list pages"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:671
+msgid "Previous"
+msgstr ""
+
+#. translators: %s: page number.
+#: includes/class-jehjl-renderer.php:674
+#, php-format
+msgid "Page %s"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:676
+msgid "Next"
+msgstr ""
+
+#. translators: 1: first place, 2: number of other places.
+#: includes/class-jehjl-renderer.php:702
+#, php-format
+msgid "%1$s + %2$s more"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:780
+msgid "Today"
+msgstr ""
+
+#: includes/class-jehjl-renderer.php:783
+msgid "Yesterday"
+msgstr ""
+
+#. translators: %s: number of days.
+#: includes/class-jehjl-renderer.php:787
+#, php-format
+msgid "%s day ago"
+msgid_plural "%s days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of months.
+#: includes/class-jehjl-renderer.php:792
+#, php-format
+msgid "%s month ago"
+msgid_plural "%s months ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of years.
+#: includes/class-jehjl-renderer.php:796
+#, php-format
+msgid "%s year ago"
+msgid_plural "%s years ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-jehjl-settings.php:26
+#: blocks/job-listings/index.js:218
+msgid "List"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:27
+#: blocks/job-listings/index.js:219
+msgid "Cards (grid)"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:28
+#: blocks/job-listings/index.js:220
+msgid "Table"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:29
+#: blocks/job-listings/index.js:221
+msgid "Compact (sidebars)"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:40
+#: blocks/job-listings/index.js:274
+msgid "None"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:41
+#: blocks/job-listings/index.js:275
+msgid "Previous / next links"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:42
+#: blocks/job-listings/index.js:276
+msgid "\"Load more\" button"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:53
+#: blocks/job-listings/index.js:179
+msgid "Any time"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:54
+#: blocks/job-listings/index.js:180
+msgid "Last 24 hours"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:55
+#: blocks/job-listings/index.js:181
+msgid "Last 3 days"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:56
+#: blocks/job-listings/index.js:182
+msgid "Last 7 days"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:57
+#: blocks/job-listings/index.js:183
+msgid "Last 14 days"
+msgstr ""
+
+#: includes/class-jehjl-settings.php:58
+#: blocks/job-listings/index.js:184
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-jehjl-widget.php:26
+msgid "Live job listings from employers’ career pages."
+msgstr ""
+
+#: includes/class-jehjl-widget.php:107
+msgid "Title:"
+msgstr ""
+
+#: includes/class-jehjl-widget.php:108
+msgid "Keywords (e.g. nurse, python):"
+msgstr ""
+
+#: includes/class-jehjl-widget.php:109
+msgid "Location (e.g. Austin, TX):"
+msgstr ""
+
+#: includes/class-jehjl-widget.php:123
+msgid "Number of jobs:"
+msgstr ""
+
+#: includes/class-jehjl-widget.php:127
+msgid "Layout:"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:150
+msgid "Import from Jobs Every Hour"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:151
+msgid "Import jobs"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:179
+msgid "Import jobs from Jobs Every Hour"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:180
+msgid "Once a day, the jobs of your saved searches are added to WP Job Manager as job listings: title, company, location, salary and a short summary. The “Apply” button of each listing opens the job’s page on Jobs Every Hour, which links to the employer’s own posting. Listings whose job is no longer in your searches are marked expired."
+msgstr ""
+
+#. translators: 1: date and time, 2: jobs added, 3: jobs updated, 4: jobs expired.
+#: includes/class-jehjl-wpjm.php:187
+#, php-format
+msgid "Last import: %1$s. Added %2$d, updated %3$d, expired %4$d."
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:204
+msgid "Daily import"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:206
+msgid "Import the saved searches below once a day"
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/class-jehjl-wpjm.php:209
+#, php-format
+msgid "Next run: %s"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:214
+msgid "New listings are"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:217
+msgid "Published"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:218
+msgid "Pending review"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:223
+msgid "Expire after"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:225
+msgid "days without being seen in the searches (each import that still finds a job extends it)"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:230
+msgid "Saved searches"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:237
+msgid "Jobs per run"
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-jehjl-wpjm.php:245
+msgid "e.g. registered nurse"
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-jehjl-wpjm.php:245
+#, php-format
+msgid "Keywords, search %d"
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-jehjl-wpjm.php:247
+msgid "e.g. Texas"
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-jehjl-wpjm.php:247
+#, php-format
+msgid "Location, search %d"
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-jehjl-wpjm.php:249
+#, php-format
+msgid "Remote only, search %d"
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-jehjl-wpjm.php:251
+#, php-format
+msgid "Jobs per run, search %d"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:262
+msgid "Run the import now"
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:296
+msgid "Nothing to import: WP Job Manager is not active or there are no saved searches."
+msgstr ""
+
+#. translators: 1: job title, 2: company, 3: place.
+#: includes/class-jehjl-wpjm.php:393
+#, php-format
+msgid "%1$s at %2$s in %3$s."
+msgstr ""
+
+#. translators: 1: job title, 2: company.
+#: includes/class-jehjl-wpjm.php:396
+#, php-format
+msgid "%1$s at %2$s."
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:401
+msgid "Remote position."
+msgstr ""
+
+#. translators: %s: salary as published.
+#: includes/class-jehjl-wpjm.php:405
+#, php-format
+msgid "Salary: %s."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-jehjl-wpjm.php:409
+#, php-format
+msgid "Posted %s."
+msgstr ""
+
+#: includes/class-jehjl-wpjm.php:415
+msgid "Full description and how to apply"
+msgstr ""
+
+#: blocks/job-listings/index.js:98
+msgid "Job title, skill or company, e.g. nurse, python, teacher. Leave empty for the newest jobs (or the defaults from Settings → Job Listings)."
+msgstr ""
+
+#: blocks/job-listings/index.js:108
+msgid "City, state or country, e.g. Austin, TX or Texas. Type \"remote\" for remote jobs."
+msgstr ""
+
+#: blocks/job-listings/index.js:129
+msgid "Category (used when there are no keywords)"
+msgstr ""
+
+#: blocks/job-listings/index.js:140
+msgid "Show every open job of one employer, e.g. Stripe. Leave empty for all employers."
+msgstr ""
+
+#: blocks/job-listings/index.js:151
+msgid "Filters"
+msgstr ""
+
+#: blocks/job-listings/index.js:195
+msgid "Order"
+msgstr ""
+
+#: blocks/job-listings/index.js:198
+msgid "Newest first"
+msgstr ""
+
+#: blocks/job-listings/index.js:199
+msgid "Best match first"
+msgstr ""
+
+#: blocks/job-listings/index.js:260
+msgid "Visitors search by keyword, place and remote. Answered by your server, no extra scripts."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block title"
+msgid "Job Listings"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block description"
+msgid "Live job listings from employers' own career pages, by Jobs Every Hour. Search by keyword and place, filter remote or entry-level jobs."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block keyword"
+msgid "jobs"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block keyword"
+msgid "job board"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block keyword"
+msgid "careers"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block keyword"
+msgid "hiring"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block keyword"
+msgid "vacancies"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation title"
+msgid "Remote Jobs"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation description"
+msgid "The newest remote jobs, as cards."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "remote"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "work from home"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "telecommute"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation title"
+msgid "Job Search"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation description"
+msgid "A search form (keyword, place, remote) with results and pages."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "search"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "job board"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "find jobs"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation title"
+msgid "Internships"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation description"
+msgid "Internships open now, for students and graduates."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "internship"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "students"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "college"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "graduate"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation title"
+msgid "Local Jobs"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation description"
+msgid "Jobs in your city or state with a search form. Set the place in the block settings."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "local"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "near me"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "city"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "community"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation title"
+msgid "Entry-Level Jobs"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation description"
+msgid "Jobs without senior titles, newest first."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "entry level"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "junior"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "first job"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation title"
+msgid "Latest Jobs (compact)"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation description"
+msgid "A short list of the newest jobs for sidebars and footers."
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "sidebar"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "latest"
+msgstr ""
+
+#: blocks/job-listings/block.json
+msgctxt "block variation keyword"
+msgid "widget"
+msgstr ""
